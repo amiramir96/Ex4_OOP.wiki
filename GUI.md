@@ -15,7 +15,7 @@ choosen via the pokemon value from the pokemon_images folder(https://github.com/
 <br>
 
 picture of whole client game: (as u can see, there is basic details in the left upper corner of the window)<br>
-<img src="https://github.com/amiramir96/Ex4_OOP/blob/main/general_images/game_window_full_pic.jpg" width"150" height="150">
+<img src="https://github.com/amiramir96/Ex4_OOP/blob/main/general_images/game_window_full_pic.jpg" width="150" height="150">
 <br>
 also, there is exit button in the Menu toolbar, if the user would like to shut down the game and the whole programme. <br>
 
