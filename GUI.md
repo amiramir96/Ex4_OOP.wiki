@@ -21,5 +21,5 @@ also, there is exit button in the Menu toolbar, if the user would like to shut d
 
 
 little clip of the game: <br>
--------------------------TBD link here -----------------------------------
+https://youtu.be/cQ43VdZfz5I
 <br>
