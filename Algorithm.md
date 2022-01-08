@@ -11,7 +11,7 @@ The agents will be placed at the beginning of the edges on which the pokemons sp
 the algorithm have to stand with the next principles:
 1. every agent shall be directed to specific pokemon at any single moment (specific pokemon is equal to specific edge on the graph).
 2. agent will move to a pokemon if and only if he is fastest to accomplish that catch.
-3. the more valued the pokemon is, the algo shall prioritize it on another pokemons. (from wikipedia[greedy_algorithm](https://en.wikipedia.org/wiki/Greedy_algorithm)
+3. the more valued the pokemon is, the algo shall prioritize it on another pokemons. (from wikipedia [greedy_algorithm](https://en.wikipedia.org/wiki/Greedy_algorithm)
 
 ### implemantation 
 first, the algorithm will stop if ALL the agents is busy.(each of the agents is in task to catch a pokemon).
